@@ -1,0 +1,2 @@
+# Smoker or Not Wiki
+
